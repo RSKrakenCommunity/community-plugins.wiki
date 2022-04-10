@@ -16,7 +16,12 @@
    
 <!-- PROJECT Name -->
 # Community Plugins
-Information about available community plugins.
+### Information about available community plugins. To use scripts download the .jars and place them into your Kraken folder located in your Documents.
+
+
+### Community Plugins Wiki
+###### Make sure you read the <a href="https://github.com/RSKrakenCommunity/community-plugins/wiki"><strong> Wiki</strong></a> for guides and information on how to use the community plugins.
+
 
 <!-- Support -->
 ### Support
