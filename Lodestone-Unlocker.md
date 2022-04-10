@@ -55,12 +55,12 @@ Ashdale
 
 
 <!-- Support -->
-### Support
+ Support
 ###### All support will be given directly inside the RS3 Botting Hub <a href="https://discord.gg/AcQvydarPx"><strong> Discord</strong></a>  in the community-API channel.  
 ###### Updates to the community API do not rely on Kraken developers to maintain and keep updated so do **NOT** request them to fix any bugs within this API.  
 
 <!-- LICENSE -->
-### License
+License
 ###### Distributed under the GNU License. See `LICENSE.txt` for more information.
 
 <!-- Jump to top button -->
