@@ -1,6 +1,6 @@
  ![Alt Text](https://i.imgur.com/F7FXc6M.png)
 
-# CommunityAPI
+# Community Plugins
 
 
 <div class="Box-body wiki-custom-sidebar markdown-body">
@@ -10,6 +10,12 @@
 <li><a href="https://github.com/RSKrakenCommunity/community-plugins/wiki/Quality-of-Life">Quality of Life
 </a></li>
 
+# CommunityAPI
+<li><a href="https://github.com/RSKrakenCommunity/CommunityAPI/wiki#project-setup">Getting Started</a></li>
+<li><a href="https://github.com/RSKrakenCommunity/CommunityAPI/wiki/Setting-up-Kraken-Bot">Setting up Kraken Bot</a></li>
+<li><a href="https://github.com/RSKrakenCommunity/CommunityAPI/wiki/Running-Kraken-on-Hyper-v">Running Kraken on Hyper v</a></li>
+<li><a href="https://github.com/RSKrakenCommunity/CommunityAPI/wiki/Kraken-Community-ImGui-in-Java">Kraken Community ImGui in Java</a></li>
+<li><a href="https://github.com/RSKrakenCommunity/CommunityAPI/wiki/Kraken-Community-API-in-Java">Kraken Community API in Java</a></li>
 
 </ul>
 
