@@ -19,8 +19,10 @@
 ![GitHub release (latest by date and asset)](https://img.shields.io/github/downloads/RSKrakenCommunity/community-plugins/v1.0.0/lodestone-unlocker.jar)
 
 Plugin for unlocking rs3 loadstones.  To use press ins and go to plugins and click start it will automatically choose the best route to unlock the loadstones.
-```
-Supported:
+
+### features 
+
+Supported:<br>
 Lumbridge
 Burthorpe
 Edgeville
@@ -46,12 +48,11 @@ Fremennik Province
 Prifddinas
 Anachronia
 
-
-Not Supported:
+<br>
+Not Supported:<br>
 Menaphos
 Ashdale
 
-```
 
 
 <!-- Support -->
