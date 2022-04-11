@@ -12,8 +12,8 @@
 
 
 <!-- PROJECT LOGO -->
+ ![Alt Text](https://i.imgur.com/0ckQLhU.png)
  ![Alt Text](https://i.imgur.com/F7FXc6M.png)
-   
 <!-- PROJECT Name -->
 # Community Plugins
 ### Information about available community plugins. To use scripts download the .jars and place them into your Kraken folder located in your Documents.
