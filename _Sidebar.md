@@ -4,7 +4,7 @@
 
 <div class="Box-body wiki-custom-sidebar markdown-body">
                     <ul>
-<li><a href="https://github.com/RSKrakenCommunity/community-plugins/wiki">Home</a></li>
+<li><a href="https://github.com/RSKrakenCommunity/community-plugins/wiki">Getting Started</a></li>
 <li><a href="https://github.com/RSKrakenCommunity/community-plugins/wiki/Lodestone-Unlocker">Loadstone Unlocker</a></li>
 <li><a href="https://github.com/RSKrakenCommunity/community-plugins/wiki/Quality-of-Life">Quality of Life
 </a></li>
