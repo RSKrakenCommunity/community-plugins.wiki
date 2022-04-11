@@ -59,6 +59,10 @@ Menaphos
 Ashdale
 ```
 
+Demo https://www.udrop.com/6v2F/Video.mp4
+
+
+
 Community Plugins Wiki
 ###### Make sure you read the <a href="https://github.com/RSKrakenCommunity/community-plugins/wiki"><strong> Wiki</strong></a> for guides and information on how to use the community plugins.
 
