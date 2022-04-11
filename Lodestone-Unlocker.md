@@ -20,9 +20,12 @@
 
 Plugin for unlocking rs3 loadstones.  To use press ins and go to plugins and click start it will automatically choose the best route to unlock the loadstones.
 
-### features 
+Known issues:
+     Some members' loadstones may not work due to quest requirements and location requirements. We need to map them into the web and we don't have an account to do that with. [4/10/2022]
 
-Supported:<br>
+```
+Supported:
+
 Lumbridge
 Burthorpe
 Edgeville
@@ -48,11 +51,12 @@ Fremennik Province
 Prifddinas
 Anachronia
 
-<br>
-Not Supported:<br>
+
+Not Supported:
+
 Menaphos
 Ashdale
-
+```
 
 
 <!-- Support -->
